@@ -1,0 +1,5 @@
+arch: x86
+ip: 10.50.0.101
+gateway: 10.50.0.1
+dns: 10.50.0.1
+qemu_machine: i440fx

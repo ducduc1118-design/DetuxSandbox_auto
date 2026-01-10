@@ -1,0 +1,5 @@
+arch: arm
+ip: 10.50.0.103
+gateway: 10.50.0.1
+dns: 10.50.0.1
+qemu_machine: virt

@@ -1,0 +1,6 @@
+arch: mips
+ip: 10.50.0.104
+gateway: 10.50.0.1
+dns: 10.50.0.1
+qemu_machine: malta
+endianness: be

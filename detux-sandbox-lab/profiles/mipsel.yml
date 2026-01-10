@@ -1,0 +1,6 @@
+arch: mipsel
+ip: 10.50.0.105
+gateway: 10.50.0.1
+dns: 10.50.0.1
+qemu_machine: malta
+endianness: le

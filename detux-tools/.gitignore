@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS
+.DS_Store
+__MACOSX/
+
+# Local configs
+.env
+.env.*
+config.yaml
+config.json
+
+# Outputs (do not commit)
+*_dataset/
+_dataset/
+cases/
+logs/
+*.log
+*.pcap
+*.cap
+*.jsonl
+*.csv
+
+# Editors
+.vscode/
+.idea/
